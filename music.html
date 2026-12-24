@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>银铜浩的音乐小站 - 音乐播放器</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+
+    <header class="site-header">
+        <div class="banner-wrap">
+            <img class="banner-img" src="images/banner.jpg" alt="深蓝色声波与唱片组成的网站横幅" width="1080" height="250">
+            <div class="banner-mask"></div>
+        <div class="banner-text">
+            <p class="kicker">MIDNIGHT RADIO</p>
+            <h1>音乐播放器</h1>
+            <p>每首歌，只留最动人的 30 秒</p>
+        </div>
+        </div>
+    </header>
+
+    <nav class="site-nav">
+        <div class="nav-inner">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="index.html">首页</a></li>
+            <li class="nav-item">
+                <a href="playlist.html">我的歌单</a>
+                <ul class="sub-nav">
+                    <li><a href="playlist.html#pop">流行</a></li>
+                    <li><a href="playlist.html#classic">古典</a></li>
+                    <li><a href="playlist.html#folk">民谣</a></li>
+                </ul>
+            </li>
+            <li class="nav-item current"><a href="music.html">音乐播放器</a></li>
+            <li class="nav-item"><a href="gallery.html">音乐相册</a></li>
+            <li class="nav-item"><a href="message.html">给我留言</a></li>
+        </ul>
+        </div>
+    </nav>
+
+    <main class="site-main clearfix">
+        <div class="content-col">
+
+            <p class="breadcrumb"><a href="index.html">首页</a> &gt; 音乐播放器</p>
+
+            <section class="section-block">
+                <h2 class="section-title">热门歌曲高潮试听 <small>每首约 30 秒</small></h2>
+                <p class="intro-text">以下精选了几首我喜欢的歌曲，截取各自<strong>副歌高潮部分约 30 秒</strong>，点击播放键即可试听。</p>
+
+                <div class="track-item">
+                    <h3>01 · We Don't Talk Anymore <span class="tag">流行</span></h3>
+                    <audio controls preload="metadata">
+                        <source src="media/track-01.mp3" type="audio/mpeg">
+                        您的浏览器不支持音频播放。
+                    </audio>
+                </div>
+
+                <div class="track-item">
+                    <h3>02 · How to Love <span class="tag">流行</span></h3>
+                    <audio controls preload="metadata">
+                        <source src="media/track-02.mp3" type="audio/mpeg">
+                        您的浏览器不支持音频播放。
+                    </audio>
+                </div>
+
+                <div class="track-item">
+                    <h3>03 · See You Again <span class="tag">流行</span></h3>
+                    <audio controls preload="metadata">
+                        <source src="media/track-03.mp3" type="audio/mpeg">
+                        您的浏览器不支持音频播放。
+                    </audio>
+                </div>
+
+                <div class="track-item">
+                    <h3>04 · 我走后 <span class="tag">华语</span></h3>
+                    <audio controls preload="metadata">
+                        <source src="media/track-04.mp3" type="audio/mpeg">
+                        您的浏览器不支持音频播放。
+                    </audio>
+                </div>
+
+                <div class="track-item">
+                    <h3>05 · 落空 <span class="tag">华语</span></h3>
+                    <audio controls preload="metadata">
+                        <source src="media/track-05.mp3" type="audio/mpeg">
+                        您的浏览器不支持音频播放。
+                    </audio>
+                </div>
+
+                <div class="track-item">
+                    <h3>06 · 方的言 <span class="tag">华语</span></h3>
+                    <audio controls preload="metadata">
+                        <source src="media/track-06.mp3" type="audio/mpeg">
+                        您的浏览器不支持音频播放。
+                    </audio>
+                </div>
+
+                <div class="track-item">
+                    <h3>背景音乐 · 童年的回忆 <span class="tag">钢琴</span></h3>
+                    <audio controls preload="metadata">
+                        <source src="media/bgm-childhood.mp3" type="audio/mpeg">
+                        您的浏览器不支持音频播放。
+                    </audio>
+                </div>
+            </section>
+
+            <section class="section-block">
+                <h2 class="section-title">音乐短视频 <small>点击播放</small></h2>
+                <div class="media-box">
+                    <video controls poster="media/video-poster.jpg" width="640" height="360">
+                        <source src="media/live-clip.mp4" type="video/mp4">
+                        您的浏览器不支持视频播放。
+                    </video>
+                    <p>一段现场音乐剪辑 · 用 poster 属性设置封面图</p>
+                </div>
+                <p><a href="index.html">&lt; 返回首页</a> &nbsp;|&nbsp; <a href="gallery.html">下一页：音乐相册 &gt;</a></p>
+            </section>
+
+        </div>
+
+        <aside class="side-col">
+            <div class="side-box">
+                <h3>曲目清单</h3>
+                <ul>
+                    <li>We Don't Talk Anymore</li>
+                    <li>How to Love</li>
+                    <li>See You Again</li>
+                    <li>我走后</li>
+                    <li>落空</li>
+                    <li>方的言</li>
+                </ul>
+            </div>
+            <div class="side-box">
+                <h3>关于音频</h3>
+                <p>所有片段均为 30 秒高潮节选，放在 media 目录下，格式为 mp3。</p>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <p>银铜浩的音乐小站 · 《Web 编程基础》期末大作业</p>
+        <p>学号：2026325010857 &nbsp;|&nbsp; 本站所有音频仅用于课程学习展示</p>
+    </footer>
+
+</div>
+<script src="js/audio.js"></script>
+</body>
+</html>

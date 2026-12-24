@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>银铜浩的音乐小站 - 首页</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+
+    <!-- 页头：五区之一 -->
+    <header class="site-header">
+        <div class="banner-wrap">
+            <img class="banner-img" src="images/banner.jpg" alt="深蓝色声波与唱片组成的网站横幅" width="1080" height="250">
+            <div class="banner-mask"></div>
+            <div class="banner-text">
+                <p class="kicker">MIDNIGHT RADIO</p>
+                <h1>银铜浩的音乐小站</h1>
+                <p>把喜欢的歌，留在一个属于自己的角落</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- 导航：五区之一，全站一致，含二级下拉 -->
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <ul class="nav-list">
+                <li class="nav-item current"><a href="index.html">首页</a></li>
+                <li class="nav-item">
+                    <a href="playlist.html">我的歌单</a>
+                    <ul class="sub-nav">
+                        <li><a href="playlist.html#pop">流行</a></li>
+                        <li><a href="playlist.html#classic">古典</a></li>
+                        <li><a href="playlist.html#folk">民谣</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="music.html">音乐播放器</a></li>
+                <li class="nav-item"><a href="gallery.html">音乐相册</a></li>
+                <li class="nav-item"><a href="message.html">给我留言</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 主体：五区之一，两列并排 -->
+    <main class="site-main clearfix">
+        <div class="content-col">
+
+            <section class="section-block">
+                <h2 class="section-title">欢迎来到我的小站 <small>About this site</small></h2>
+                <p class="intro-text">你好，我是<strong>银铜浩</strong>，一名热爱音乐的学生。这个网站是我学习《Web 编程基础》课程后的期末作品，用来分享我常听的歌、喜欢的旋律，以及一些关于音乐的小心情。</p>
+                <p class="intro-text">在这里你可以：浏览我整理的<strong>歌单</strong>、在<strong>音乐播放器</strong>里直接试听几首热门歌曲的高潮片段、翻看我的<strong>音乐相册</strong>，还可以给我<strong>留言</strong>。希望你能找到一首喜欢的歌。</p>
+            </section>
+
+            <section class="section-block">
+                <h2 class="section-title">我的音乐分类 <small>点击唱片进入歌单</small></h2>
+                <ul class="card-list clearfix">
+                    <li>
+                        <a href="playlist.html#pop"><div class="vinyl"><img src="images/cover-pop.jpg" alt="流行音乐封面：橙色渐变唱片" width="174" height="174"></div></a>
+                        <h3>流行</h3>
+                        <p>当下热门的流行金曲</p>
+                    </li>
+                    <li>
+                        <a href="playlist.html#classic"><div class="vinyl"><img src="images/cover-classic.jpg" alt="古典音乐封面：黑白钢琴键盘" width="174" height="174"></div></a>
+                        <h3>古典</h3>
+                        <p>钢琴与经典的旋律</p>
+                    </li>
+                    <li class="last">
+                        <a href="playlist.html#folk"><div class="vinyl"><img src="images/cover-folk.jpg" alt="民谣音乐封面：木质吉他" width="174" height="174"></div></a>
+                        <h3>民谣</h3>
+                        <p>安静治愈的民谣时光</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="section-block">
+                <h2 class="section-title">试听一小段 <small>点击播放键即可</small></h2>
+                <div class="media-box">
+                    <audio controls preload="metadata">
+                        <source src="media/bgm-childhood.mp3" type="audio/mpeg">
+                        您的浏览器不支持音频播放，请下载后收听。
+                    </audio>
+                    <p>《童年的回忆》· 本站背景音乐，也是我最喜欢的一首钢琴曲。</p>
+                </div>
+                <p><a href="music.html">进入音乐播放器，收听更多热门歌曲 &gt;</a></p>
+            </section>
+
+        </div>
+
+        <aside class="side-col">
+            <div class="side-box">
+                <h3>站点速览</h3>
+                <ul>
+                    <li>5 个栏目，页面互相跳转</li>
+                    <li>7 首歌曲，高潮片段试听</li>
+                    <li>背景音乐《童年的回忆》</li>
+                    <li>相册与视频分享</li>
+                </ul>
+            </div>
+            <div class="side-box">
+                <h3>站长信息</h3>
+                <p>姓名：银铜浩</p>
+                <p>学号：2026325010857</p>
+                <p>课程：《Web 编程基础》</p>
+            </div>
+            <div class="side-box">
+                <h3>小贴士</h3>
+                <p>页面右下角有一个背景音乐开关，点一下 ♪ 就能打开或关闭循环播放。</p>
+            </div>
+        </aside>
+    </main>
+
+    <!-- 页脚：五区之一，贴底 -->
+    <footer class="site-footer">
+        <p>银铜浩的音乐小站 · 《Web 编程基础》期末大作业</p>
+        <p>学号：2026325010857 &nbsp;|&nbsp; 本站所有音频仅用于课程学习展示</p>
+    </footer>
+
+</div>
+<script src="js/audio.js"></script>
+</body>
+</html>

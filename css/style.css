@@ -1,0 +1,562 @@
+/* ==========================================================
+   style.css · 银铜浩的音乐小站（午夜电台 · 黑胶复古）
+   分区：1 全局与重置   2 页面框架   3 页头与导航
+        4 主体两列     5 内容组件   6 表格与表单
+        7 画廊与多媒体 8 背景音乐控件 9 页脚
+   三色方案：主色 #2b1b3a（深紫）/ 辅助色 #ff6b6b（珊瑚）/ 强调色 #ffd166（金黄）
+   ========================================================== */
+
+/* ========== 1. 全局与重置 ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #3a2b45;
+    background: #e9e2d8;
+}
+
+a {
+    color: #ff6b6b;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ffd166;
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    border: 0;
+    display: block;
+}
+
+.clearfix:after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* ========== 2. 页面框架（五区 + 居中 + 页脚贴底） ========== */
+.page {
+    position: relative;
+    width: 1080px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding-bottom: 100px;
+    background: #fdf9f3;
+    box-shadow: 0 0 20px rgba(43, 27, 58, 0.15);
+}
+
+/* ========== 3. 页头与导航 ========== */
+.site-header {
+    position: relative;
+    background: #2b1b3a;
+    overflow: hidden;
+}
+
+/* 横幅加半透明深紫蒙层，营造午夜氛围 */
+.banner-wrap {
+    position: relative;
+}
+
+.banner-img {
+    width: 1080px;
+    height: 250px;
+    opacity: 0.55;
+}
+
+.banner-mask {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #2b1b3a;
+    opacity: 0.42;
+}
+
+.banner-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 62px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.banner-text .kicker {
+    font-size: 14px;
+    letter-spacing: 6px;
+    color: #ffd166;
+}
+
+.banner-text h1 {
+    font-size: 40px;
+    letter-spacing: 4px;
+    margin: 8px 0;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.5);
+}
+
+.banner-text p {
+    font-size: 16px;
+    color: #f3e9ff;
+}
+
+.site-nav {
+    background: #3a2550;
+    border-bottom: 4px solid #ff6b6b;
+}
+
+.site-nav .nav-list {
+    list-style: none;
+    text-align: center;
+}
+
+/* 胶囊导航：float 排列，居中靠 inline-block 容器 */
+.nav-inner {
+    display: inline-block;
+}
+
+.site-nav .nav-item {
+    float: left;
+    position: relative;
+    margin: 10px 6px;
+}
+
+.site-nav .nav-item > a {
+    display: block;
+    padding: 9px 26px;
+    color: #f3e9ff;
+    font-size: 16px;
+    border: 1px solid transparent;
+    border-radius: 22px;
+}
+
+.site-nav .nav-item > a:hover {
+    border-color: #ffd166;
+    color: #ffd166;
+    text-decoration: none;
+}
+
+/* current 高亮：珊瑚实心胶囊 */
+.site-nav .nav-item.current > a {
+    background: #ff6b6b;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* 二级下拉导航：悬停显示 */
+.sub-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 20;
+    width: 130px;
+    list-style: none;
+    background: #2b1b3a;
+    border: 1px solid #ff6b6b;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.nav-item:hover .sub-nav {
+    display: block;
+}
+
+.sub-nav a {
+    display: block;
+    padding: 8px 16px;
+    color: #f3e9ff;
+    font-size: 15px;
+}
+
+.sub-nav a:hover {
+    background: #ff6b6b;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* ========== 4. 主体两列 ========== */
+.site-main {
+    padding: 30px 40px 20px;
+    min-height: 520px;
+}
+
+.content-col {
+    float: left;
+    width: 680px;
+}
+
+.side-col {
+    float: right;
+    width: 280px;
+}
+
+.breadcrumb {
+    font-size: 14px;
+    color: #9b8aa8;
+    margin-bottom: 16px;
+}
+
+.breadcrumb a {
+    color: #ff6b6b;
+}
+
+/* ========== 5. 内容组件 ========== */
+.section-block {
+    margin-bottom: 34px;
+}
+
+/* 标题：左侧双色竖线 */
+.section-title {
+    font-size: 22px;
+    color: #2b1b3a;
+    border-left: 6px solid #ff6b6b;
+    padding-left: 14px;
+    margin-bottom: 14px;
+}
+
+.section-title small {
+    font-size: 14px;
+    color: #9b8aa8;
+    font-weight: normal;
+    margin-left: 8px;
+}
+
+.intro-text {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* 侧栏：深紫卡片 */
+.side-box {
+    background: #2b1b3a;
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 20px;
+    border-top: 3px solid #ffd166;
+}
+
+.side-box h3 {
+    font-size: 17px;
+    color: #ffd166;
+    margin-bottom: 10px;
+}
+
+.side-box p,
+.side-box li {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #e6dcf0;
+}
+
+.side-box ul {
+    list-style: none;
+}
+
+.side-box li {
+    padding-left: 16px;
+    position: relative;
+}
+
+.side-box li:before {
+    content: "♪";
+    color: #ffd166;
+    position: absolute;
+    left: 0;
+}
+
+.side-box a {
+    color: #ffd166;
+}
+
+/* 黑胶唱片封面卡片：圆形图 + 中心孔 */
+.card-list {
+    list-style: none;
+}
+
+.card-list li {
+    float: left;
+    width: 210px;
+    margin-right: 25px;
+    text-align: center;
+}
+
+.card-list li.last {
+    margin-right: 0;
+}
+
+.vinyl {
+    position: relative;
+    width: 190px;
+    height: 190px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: #2b1b3a;
+    padding: 8px;
+}
+
+.vinyl img {
+    width: 174px;
+    height: 174px;
+    border-radius: 50%;
+    border: 3px solid #ffd166;
+}
+
+/* 唱片中心孔 */
+.vinyl:after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 26px;
+    height: 26px;
+    margin: -13px 0 0 -13px;
+    border-radius: 50%;
+    background: #fdf9f3;
+    border: 4px solid #ff6b6b;
+}
+
+.card-list h3 {
+    font-size: 17px;
+    color: #2b1b3a;
+    margin: 14px 0 6px;
+}
+
+.card-list p {
+    font-size: 14px;
+    color: #7a6a88;
+    line-height: 1.6;
+}
+
+/* ========== 6. 表格与表单 ========== */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 18px;
+    font-size: 15px;
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid #d8cbe2;
+    padding: 9px 12px;
+    text-align: center;
+}
+
+.data-table th {
+    background: #2b1b3a;
+    color: #ffd166;
+    font-weight: bold;
+}
+
+.data-table tr:nth-child(even) td {
+    background: #f6eff8;
+}
+
+.contact-form {
+    background: #f6eff8;
+    border: 1px solid #d8cbe2;
+    border-radius: 8px;
+    padding: 22px 24px;
+}
+
+.form-row {
+    margin-bottom: 16px;
+}
+
+.form-row label {
+    display: block;
+    font-size: 15px;
+    color: #2b1b3a;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+    width: 100%;
+    padding: 9px 10px;
+    font-size: 15px;
+    font-family: inherit;
+    border: 1px solid #d8cbe2;
+    border-radius: 4px;
+    background: #ffffff;
+}
+
+.form-row textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+    border-color: #ff6b6b;
+    outline: none;
+}
+
+.submit-btn {
+    background: #ff6b6b;
+    color: #ffffff;
+    border: 0;
+    border-radius: 20px;
+    padding: 10px 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #ffd166;
+    color: #2b1b3a;
+}
+
+/* ========== 7. 画廊与多媒体 ========== */
+.gallery-list {
+    list-style: none;
+}
+
+.gallery-list li {
+    float: left;
+    width: 210px;
+    margin: 0 25px 22px 0;
+}
+
+.gallery-list li:nth-child(3n) {
+    margin-right: 0;
+}
+
+.gallery-list img {
+    width: 210px;
+    height: 132px;
+    border-radius: 8px;
+    border: 3px solid #ffd166;
+    transition: transform 0.3s;
+}
+
+.gallery-list li:hover img {
+    transform: scale(1.06) rotate(-2deg);
+    border-color: #ff6b6b;
+}
+
+.gallery-list p {
+    font-size: 14px;
+    color: #7a6a88;
+    margin-top: 6px;
+    text-align: center;
+}
+
+.media-box {
+    background: #f6eff8;
+    border: 1px solid #d8cbe2;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.media-box audio {
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.media-box video {
+    width: 100%;
+    height: auto;
+}
+
+.media-box p {
+    font-size: 14px;
+    color: #7a6a88;
+}
+
+.track-item {
+    border-bottom: 1px dashed #d8cbe2;
+    padding: 12px 0;
+}
+
+.track-item h3 {
+    font-size: 17px;
+    color: #2b1b3a;
+    margin-bottom: 4px;
+}
+
+.track-item .tag {
+    display: inline-block;
+    font-size: 13px;
+    color: #2b1b3a;
+    background: #ffd166;
+    padding: 1px 10px;
+    border-radius: 10px;
+    margin-left: 8px;
+}
+
+/* ========== 8. 背景音乐控件 ========== */
+.bgm-widget {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 99;
+    background: #2b1b3a;
+    border: 2px solid #ffd166;
+    border-radius: 24px;
+    padding: 6px 14px 6px 6px;
+    box-shadow: 0 3px 12px rgba(43, 27, 58, 0.4);
+}
+
+.bgm-toggle,
+.bgm-label {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.bgm-toggle {
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 50%;
+    background: #ff6b6b;
+    color: #ffffff;
+    font-size: 18px;
+    cursor: pointer;
+    line-height: 34px;
+    text-align: center;
+}
+
+.bgm-widget.is-muted .bgm-toggle {
+    background: #7a6a88;
+}
+
+.bgm-label {
+    color: #ffd166;
+    font-size: 13px;
+    margin-left: 10px;
+}
+
+/* ========== 9. 页脚（贴底） ========== */
+.site-footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: #2b1b3a;
+    border-top: 4px solid #ffd166;
+    color: #e6dcf0;
+    text-align: center;
+    padding-top: 24px;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.site-footer a {
+    color: #ffd166;
+}

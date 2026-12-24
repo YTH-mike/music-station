@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>银铜浩的音乐小站 - 音乐相册</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+
+    <header class="site-header">
+        <div class="banner-wrap">
+            <img class="banner-img" src="images/banner.jpg" alt="深蓝色声波与唱片组成的网站横幅" width="1080" height="250">
+            <div class="banner-mask"></div>
+        <div class="banner-text">
+            <p class="kicker">MIDNIGHT RADIO</p>
+            <h1>音乐相册</h1>
+            <p>用图片记录我和音乐的故事</p>
+        </div>
+        </div>
+    </header>
+
+    <nav class="site-nav">
+        <div class="nav-inner">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="index.html">首页</a></li>
+            <li class="nav-item">
+                <a href="playlist.html">我的歌单</a>
+                <ul class="sub-nav">
+                    <li><a href="playlist.html#pop">流行</a></li>
+                    <li><a href="playlist.html#classic">古典</a></li>
+                    <li><a href="playlist.html#folk">民谣</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="music.html">音乐播放器</a></li>
+            <li class="nav-item current"><a href="gallery.html">音乐相册</a></li>
+            <li class="nav-item"><a href="message.html">给我留言</a></li>
+        </ul>
+        </div>
+    </nav>
+
+    <main class="site-main clearfix">
+        <div class="content-col">
+
+            <p class="breadcrumb"><a href="index.html">首页</a> &gt; 音乐相册</p>
+
+            <section class="section-block">
+                <h2 class="section-title">日常听歌 <small>鼠标悬停看效果</small></h2>
+                <p class="intro-text">这些是我平时听歌、看演出的一些照片。画廊用 <strong>ul + li</strong> 布局，把鼠标放到图片上会有放大效果。</p>
+                <ul class="gallery-list clearfix">
+                    <li><a href="images/gallery-1.jpg"><img src="images/gallery-1.jpg" alt="戴着耳机听歌的桌面场景" width="210" height="132"></a><p>睡前单曲循环</p></li>
+                    <li><a href="images/gallery-2.jpg"><img src="images/gallery-2.jpg" alt="唱片机与黑胶唱片特写" width="210" height="132"></a><p>我的黑胶收藏</p></li>
+                    <li><a href="images/gallery-3.jpg"><img src="images/gallery-3.jpg" alt="音乐会现场的灯光" width="210" height="132"></a><p>第一次看 Live</p></li>
+                    <li><a href="images/gallery-4.jpg"><img src="images/gallery-4.jpg" alt="窗边阳光下的吉他" width="210" height="132"></a><p>午后的吉他</p></li>
+                    <li><a href="images/gallery-5.jpg"><img src="images/gallery-5.jpg" alt="写歌用的笔记本与钢笔" width="210" height="132"></a><p>记歌词的小本子</p></li>
+                    <li><a href="images/gallery-6.jpg"><img src="images/gallery-6.jpg" alt="夜晚城市的霓虹灯" width="210" height="132"></a><p>夜行时听的歌</p></li>
+                </ul>
+                <p><a href="music.html">&lt; 上一页：音乐播放器</a> &nbsp;|&nbsp; <a href="message.html">下一页：给我留言 &gt;</a></p>
+            </section>
+
+        </div>
+
+        <aside class="side-col">
+            <div class="side-box">
+                <h3>相册说明</h3>
+                <p>共 6 张图片，单张都在 200KB 以内，并标注了宽高，加载快、不变形。</p>
+            </div>
+            <div class="side-box">
+                <h3>实现要点</h3>
+                <ul>
+                    <li>ul + li 排列</li>
+                    <li>float 三列布局</li>
+                    <li>hover 放大效果</li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <p>银铜浩的音乐小站 · 《Web 编程基础》期末大作业</p>
+        <p>学号：2026325010857 &nbsp;|&nbsp; 本站所有音频仅用于课程学习展示</p>
+    </footer>
+
+</div>
+<script src="js/audio.js"></script>
+</body>
+</html>

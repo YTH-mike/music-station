@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>银铜浩的音乐小站 - 我的歌单</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+
+    <header class="site-header">
+        <div class="banner-wrap">
+            <img class="banner-img" src="images/banner.jpg" alt="深蓝色声波与唱片组成的网站横幅" width="1080" height="250">
+            <div class="banner-mask"></div>
+        <div class="banner-text">
+            <p class="kicker">MIDNIGHT RADIO</p>
+            <h1>我的歌单</h1>
+            <p>流行 · 古典 · 民谣，总有一首适合此刻的你</p>
+        </div>
+        </div>
+    </header>
+
+    <nav class="site-nav">
+        <div class="nav-inner">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="index.html">首页</a></li>
+            <li class="nav-item current">
+                <a href="playlist.html">我的歌单</a>
+                <ul class="sub-nav">
+                    <li><a href="playlist.html#pop">流行</a></li>
+                    <li><a href="playlist.html#classic">古典</a></li>
+                    <li><a href="playlist.html#folk">民谣</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="music.html">音乐播放器</a></li>
+            <li class="nav-item"><a href="gallery.html">音乐相册</a></li>
+            <li class="nav-item"><a href="message.html">给我留言</a></li>
+        </ul>
+        </div>
+    </nav>
+
+    <main class="site-main clearfix">
+        <div class="content-col">
+
+            <p class="breadcrumb"><a href="index.html">首页</a> &gt; 我的歌单</p>
+
+            <section class="section-block">
+                <h2 class="section-title">听歌记录 <small>按风格整理</small></h2>
+                <p class="intro-text">下面按流行、古典、民谣三类整理了我常听的歌，点击试听可跳转到播放器收听高潮片段。</p>
+
+                <!-- 表格：CSS 边框 + 合并单元格 -->
+                <table class="data-table">
+                    <caption style="caption-side:bottom;font-size:14px;color:#7a8399;margin-top:8px;">表 1　我的音乐风格统计</caption>
+                    <thead>
+                        <tr>
+                            <th>风格</th>
+                            <th>代表曲目</th>
+                            <th>数量</th>
+                            <th>听歌场景</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>流行</strong></td>
+                            <td>See You Again 等</td>
+                            <td>3</td>
+                            <td rowspan="2">通勤 / 运动</td>
+                        </tr>
+                        <tr>
+                            <td><strong>民谣</strong></td>
+                            <td>《方的言》等</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td><strong>古典</strong></td>
+                            <td>《童年的回忆》</td>
+                            <td>2</td>
+                            <td>学习 / 睡前</td>
+                        </tr>
+                        <tr>
+                            <td colspan="4">合计：本站共收录 6 首歌曲片段 + 1 首背景音乐</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="section-block" id="pop">
+                <h2 class="section-title">流行 <small>Pop</small></h2>
+                <div class="media-box">
+                    <audio controls preload="metadata">
+                        <source src="media/track-01.mp3" type="audio/mpeg">
+                        您的浏览器不支持音频播放。
+                    </audio>
+                    <p>《We Don't Talk Anymore》· 片段试听</p>
+                </div>
+                <p><a href="music.html">在播放器里查看完整曲目列表 &gt;</a></p>
+            </section>
+
+            <section class="section-block" id="classic">
+                <h2 class="section-title">古典 <small>Classical</small></h2>
+                <div class="media-box">
+                    <audio controls preload="metadata">
+                        <source src="media/bgm-childhood.mp3" type="audio/mpeg">
+                        您的浏览器不支持音频播放。
+                    </audio>
+                    <p>《童年的回忆》· 钢琴曲片段</p>
+                </div>
+            </section>
+
+            <section class="section-block" id="folk">
+                <h2 class="section-title">民谣 <small>Folk</small></h2>
+                <div class="media-box">
+                    <audio controls preload="metadata">
+                        <source src="media/track-06.mp3" type="audio/mpeg">
+                        您的浏览器不支持音频播放。
+                    </audio>
+                    <p>《方的言》· 片段试听</p>
+                </div>
+                <p><a href="index.html">&lt; 返回首页</a></p>
+            </section>
+
+        </div>
+
+        <aside class="side-col">
+            <div class="side-box">
+                <h3>本页栏目</h3>
+                <ul>
+                    <li><a href="playlist.html#pop">流行音乐</a></li>
+                    <li><a href="playlist.html#classic">古典音乐</a></li>
+                    <li><a href="playlist.html#folk">民谣音乐</a></li>
+                </ul>
+            </div>
+            <div class="side-box">
+                <h3>歌单说明</h3>
+                <p>每类放了一首代表曲目，点击播放器下方的链接可查看全部 6 首歌。</p>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <p>银铜浩的音乐小站 · 《Web 编程基础》期末大作业</p>
+        <p>学号：2026325010857 &nbsp;|&nbsp; 本站所有音频仅用于课程学习展示</p>
+    </footer>
+
+</div>
+<script src="js/audio.js"></script>
+</body>
+</html>
